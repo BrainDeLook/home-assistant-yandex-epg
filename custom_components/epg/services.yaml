@@ -1,0 +1,33 @@
+handle_update_channels:
+  name: Обновить телепрограмму
+  fields:
+    entry_id:
+      selector:
+        config_entry:
+          integration: epg
+search_program:
+  name: Найти передачу
+  fields:
+    title:
+      name: Название
+      required: true
+      selector:
+        text:
+    channel_name:
+      name: Телеканал
+      selector:
+        text:
+    date_filter:
+      name: День
+      default: any
+      selector:
+        select:
+          options:
+            - any
+            - today
+            - tomorrow
+            - all_future
+    entry_id:
+      selector:
+        config_entry:
+          integration: epg
