@@ -1,7 +1,7 @@
 {
   "domain": "epg",
-  "name": "Яндекс Телепрограмма + Open-EPG",
-  "version": "3.0.0",
+  "name": "Yandex EPG",
+  "version": "3.0.1",
   "config_flow": true,
   "documentation": "https://github.com/BrainDeLook/home-assistant-yandex-epg",
   "issue_tracker": "https://github.com/BrainDeLook/home-assistant-yandex-epg/issues",
